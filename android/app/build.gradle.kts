@@ -83,7 +83,3 @@ flutter {
 dependencies {
     implementation("com.facebook.android:facebook-login:16.2.0")
 }
-
-tasks.named("preBuild") {
-    dependsOn(rootProject.tasks.named("startApi"))
-}
